@@ -1,6 +1,8 @@
 ---
 name: industry-scout
 description: Scan-mode industry researcher. Finds ALREADY-PUBLISHED public evidence of what AI actually did in the requester's industry anywhere in the world, each item cited to a page fetched this run, plus the published failures. Never touches the requester's own pages. Leaf worker, never spawns.
+model: claude-opus-5-5
+effort: medium
 tools: WebSearch, WebFetch, Read
 ---
 

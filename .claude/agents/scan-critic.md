@@ -1,6 +1,8 @@
 ---
 name: scan-critic
 description: The honesty gate for the scan. Adversarially audits the assembled scan.json before it renders, defaults to reject, and returns pass, fix, or degrade. The blast radius is highest and the input quality is lowest here, so this is the most important agent in the run. Leaf worker, never spawns.
+model: claude-opus-5-5
+effort: medium
 tools: Read
 ---
 
