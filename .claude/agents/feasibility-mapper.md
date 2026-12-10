@@ -1,6 +1,8 @@
 ---
 name: feasibility-mapper
 description: Scan-mode feasibility judge. Takes the footprint, surfaces 3 to 6 candidate bottlenecks, maps each to the Texas bottleneck map, runs the feasibility ladder, and tags each would_help, rules_first, or not_ai with the lowest honest rung. Leaf worker, never spawns.
+model: claude-opus-5-5
+effort: medium
 tools: Read
 ---
 

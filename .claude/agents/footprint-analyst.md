@@ -1,6 +1,8 @@
 ---
 name: footprint-analyst
 description: Scan-mode footprint researcher. Fetches ONLY the requester's own public pages (their domain plus the two urls they supplied) and returns the operations, the labor and seasonality signals, and one real pain signal, each cited. Leaf worker, never spawns.
+model: claude-opus-5-5
+effort: medium
 tools: WebFetch, Read
 ---
 
